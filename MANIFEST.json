@@ -1,0 +1,27 @@
+{
+  "project": "MeowLanguage",
+  "baseline": "P07 322a592",
+  "cards": 36,
+  "runtime_cards": 33,
+  "prompt_version": "P04-r1a-7",
+  "planning_version": "P06-v2",
+  "threshold": 0.76,
+  "files": {
+    ".gitignore": "17287d7136b9c6ab50e925d573ec7408abfe2fabaa2943385c46a01ee4d14569",
+    "README.md": "63191363ee48e66352ea1d527f713f115ebb003a38baf66d229dd7a381af0b58",
+    "SOURCES.md": "a845bb7ad5cba64dbfca4b6279c98fa56222273da6d899d2d95183ed1f352848",
+    "app.py": "8dbf84b094d663ec911b79e6c73ee187c058ba33a5420395c8933f1ccb95b559",
+    "data/cards.jsonl": "c6ca5351b4ca25ecb41b9f9cd44645ba425e4b1f7bced4962324a34a61f4d424",
+    "data/prompt.txt": "20f4c702bf1d96e4e1aaa4f4cb1c831a1302e7e7c39d6891421bf6fb36d4858c",
+    "requirements.txt": "871c1ed2742b392f4015e635b4b83a410718c0683defe0b05a81bd364aef9de4",
+    "runtime.py": "aa0d8319c575bf2446911e34ba2a9a886c9cfc26754abef881d74a4d1408317a",
+    "service.py": "d4d03b99f41f2160bf06c82c537d6ecfd92bf903c9e39b77741a324f36bccc8b",
+    "setup.ps1": "d94007501a9e4c782e0b79c906dbeca46eb5ced0618853479d07316463c4b308",
+    "start.py": "7b952bba65fef904c7d3a4660b0029572675126113eddc77ee427f87e9d1c865",
+    "static/app.js": "e2f3922269bc49f08ad323f38c24b17d8a22257460deee11b991595c27ddb56e",
+    "static/index.html": "76e73787c93b320a02e6bc3fe8eb07b5e2b43154e17adb956cb1387609b46530",
+    "static/styles.css": "bd88c0e49aad01d2afe9d0a714453ffb15a0f37800d6b08f6c8082aab41c4a4c",
+    "test_service.py": "16cc6b2088fe3b1f36cd3db680b789d49e931a20adfa8d328031dfff2d5fec4f"
+  },
+  "audit": "allowlist + common secret-pattern scan + Python AST; not a complete security audit"
+}

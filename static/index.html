@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MeowLanguage｜喵哩龜兒子</title><link rel="stylesheet" href="styles.css"><script defer src="app.js"></script></head>
+<body>
+<header><a class="brand" href="./"><span class="logo">🐈</span><span>MeowLanguage<small>喵哩龜兒子</small></span></a><div class="head-actions"><button id="lang" class="secondary">English</button><button id="reset" class="secondary" data-zh="清除紀錄" data-en="Clear session">清除紀錄</button></div></header>
+<main>
+<section class="intro"><p class="eyebrow" data-zh="貓咪行為・影像觀察" data-en="FELINE BEHAVIOUR · PHOTO OBSERVATION">貓咪行為・影像觀察</p><h1 data-zh="讀懂牠的小小訊息。" data-en="Understand their little signals.">讀懂牠的小小訊息。</h1><p data-zh="從照片中的可見特徵出發，結合拍攝情境與研究文獻，探索貓咪可能的情緒。" data-en="Explore possible feline emotions using visible features, context, and research evidence.">從照片中的可見特徵出發，結合拍攝情境與研究文獻，探索貓咪可能的情緒。</p></section>
+<div class="layout"><aside>
+<section class="panel input-panel"><div class="section-title"><h2 data-zh="照片與情境" data-en="Photo & context">照片與情境</h2><button id="new" class="text-button" data-zh="＋ 新照片" data-en="+ New photo">＋ 新照片</button></div>
+<label id="drop" class="drop" for="file"><img id="preview" alt="" hidden><div id="uploadHint"><span class="upload-icon">＋</span><strong data-zh="選擇或拖曳貓咪照片" data-en="Choose or drop a cat photo">選擇或拖曳貓咪照片</strong><small>JPEG · PNG · WebP · 8 MB</small></div><input id="file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<label for="context" class="field-label" data-zh="拍攝情境（選填）" data-en="Photo context (optional)">拍攝情境（選填）</label><textarea id="context" maxlength="1000" rows="4" placeholder="例如：正在窗邊休息，剛剛看到一隻鳥。"></textarea>
+<button id="start" class="primary full" data-zh="開始分析" data-en="Analyze photo" disabled>開始分析</button>
+<div class="progress" aria-live="polite"><span id="statusDot"></span><span id="status">等待上傳照片</span></div>
+<ol id="steps"><li data-zh="影像辨識" data-en="Image observation">影像辨識</li><li data-zh="研究文獻檢索" data-en="Evidence retrieval">研究文獻檢索</li><li data-zh="情境與分析" data-en="Context & analysis">情境與分析</li></ol>
+</section>
+<section class="panel history-panel"><h2 data-zh="當次紀錄" data-en="Session history">當次紀錄</h2><div id="history"></div></section>
+</aside>
+<section class="panel result-panel"><div class="section-title"><h2 data-zh="貓咪觀察室" data-en="Observation room">貓咪觀察室</h2><span class="tag" data-zh="研究文獻輔助" data-en="Research-grounded">研究文獻輔助</span></div>
+<div id="error" class="error" role="alert" hidden></div><div id="output" aria-live="polite"></div>
+<div id="questionArea" hidden><div id="question" class="question"></div><form id="replyForm"><label class="sr-only" for="reply">Reply</label><input id="reply" maxlength="500"><button class="primary" data-zh="送出" data-en="Send">送出</button></form><div class="quick"><button id="unknown" class="secondary" data-zh="不知道" data-en="I don't know">不知道</button><button id="direct" class="secondary" data-zh="直接分析" data-en="Analyze now">直接分析</button></div></div>
+<div id="followArea" hidden><h3 data-zh="針對這張照片繼續提問" data-en="Ask about this photo">針對這張照片繼續提問</h3><form id="followForm"><label class="sr-only" for="follow">Question</label><input id="follow" maxlength="500"><button class="primary" data-zh="詢問" data-en="Ask">詢問</button></form><div id="followOutput"></div></div>
+</section></div>
+<footer data-zh="分析僅供行為觀察參考，不是獸醫診斷。照片與對話僅保留於當次網站工作階段；分析與翻譯會傳送必要資料至 Gemini API。" data-en="For behaviour observation, not veterinary diagnosis. Photos and conversations are kept only for this website session; necessary data is sent to the Gemini API for analysis and translation.">分析僅供行為觀察參考，不是獸醫診斷。照片與對話僅保留於當次網站工作階段；分析與翻譯會傳送必要資料至 Gemini API。</footer>
+</main></body></html>

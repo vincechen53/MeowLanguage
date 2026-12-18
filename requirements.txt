@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pillow
+numpy
+torch
+faiss-cpu
+transformers
